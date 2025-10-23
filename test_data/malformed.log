@@ -1,0 +1,6 @@
+This is not a valid log line
+127.0.0.1 - - [25/Dec/2023:10:00:00 +0000] "GET / HTTP/1.1" 200 1234
+Another invalid line without proper format
+127.0.0.1 - - [25/Dec/2023:10:06:00 +0000] "GET /page1 HTTP/1.1" 200 5678
+Missing timestamp - GET /page2 HTTP/1.1" 200 9012
+127.0.0.1 - - [invalid-timestamp] "GET /page3 HTTP/1.1" 200 3456
