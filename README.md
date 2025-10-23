@@ -168,4 +168,4 @@ The tool gracefully handles:
 
 ## License
 
-[Add your license information here]
+BSD License
