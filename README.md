@@ -150,14 +150,6 @@ The tool is optimized for processing large log files:
 - Optional progress reporting
 - Efficient timestamp extraction using regular expressions
 
-## Error Handling
-
-The tool gracefully handles:
-- Malformed log entries (with warnings)
-- Missing or unparseable timestamps
-- File I/O errors
-- Invalid configuration parameters
-
 ## Contributing
 
 1. Fork the repository
