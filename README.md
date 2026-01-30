@@ -125,14 +125,6 @@ Summary:
 127.0.0.1 - - [23/Oct/2025:10:00:01 +0000] "GET /index.html HTTP/1.1" 200 1024 "-" "Mozilla/5.0"
 ```
 
-## Use Cases
-
-- **Server Downtime Detection**: Identify periods when your web server was down
-- **Log Analysis Gaps**: Find missing log entries due to log rotation issues
-- **Traffic Pattern Analysis**: Understand periods of low or no activity
-- **Monitoring**: Set up alerts for significant gaps in log entries
-- **Debugging**: Identify timing issues in request processing
-
 ## Time Threshold Formats
 
 The tool supports various time duration formats:
@@ -141,22 +133,6 @@ The tool supports various time duration formats:
 - `5m` - 5 minutes
 - `1h` - 1 hour
 - `2h30m` - 2 hours and 30 minutes
-
-## Performance
-
-The tool is optimized for processing large log files:
-- Streaming line-by-line processing
-- Low memory footprint
-- Optional progress reporting
-- Efficient timestamp extraction using regular expressions
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
 
 ## License
 
